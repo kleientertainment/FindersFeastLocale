@@ -9,9 +9,14 @@ msgstr ""
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
-msgstr "¡Astillas y tablones!\n¡Un contenedor tan grandioso!\n¡Estamos seguros de que puedes encontrarlos,\npor toda la arena!"
+msgstr "¡Astillas y tablones!\n¡Un contenedor tan grandioso!\n¡Seguros de que las encuentras,\npor toda la arena!"
 
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Pequeñas esferas redondas\nTodas acogidas en verdor\n¡Tan fáciles de recoger,\nel número es dieciséis!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Tan frío en el suelo,\nun asunto frágil.\nMuévelos de vuelta a casa,\nbajo la alta mirada de mamá!"
