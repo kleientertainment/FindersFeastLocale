@@ -19,4 +19,4 @@ msgstr "Pequeñas esferas redondas\nTodas acogidas en verdor\n¡Tan fáciles de 
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Tan frío en el suelo,\nun asunto frágil.\nMuévelos de vuelta a casa,\nbajo la alta mirada de mamá!"
+msgstr "Tan fríos en el suelo,\nun asunto frágil.\n¡Muévelos de vuelta a casa,\nbajo la alta mirada de mamá!"
