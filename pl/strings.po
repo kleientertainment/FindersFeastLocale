@@ -72,4 +72,4 @@ msgstr "W środku ciemność mnie otacza,\nKiedyś sięgało nieba wysoko.\nTera
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "Niemożliwa walka,\ngdy masz ich za mało\nZnajdź całą ammunicję,\nco zimna jest i kulista!"
+msgstr "Niemożliwa walka,\ngdy masz ich za mało\nZnajdź całą amunicję,\nco zimna jest i kulista!"
