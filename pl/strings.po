@@ -68,3 +68,8 @@ msgstr "Ach, błyszczące kamienie!\nCóż za wspaniałe znalezisko!\nNim rozpoc
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "W środku ciemność mnie otacza,\nKiedyś sięgało nieba wysoko.\nTeraz leży przewrócone,\nZnajdź mnie, wytężając oko!"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Niemożliwa walka,\ngdy masz ich za mało\nZnajdź całą ammunicję,\nco zimna jest i kulista!"
