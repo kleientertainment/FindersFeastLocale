@@ -174,4 +174,13 @@ msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "Néhány ijesztő rágcsa!\nKérlek adjál neki bőven!\nHiszen nagyra növekszik,\nha eszik a szőrnyű ebédből!"
 
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "Egy arc mi mutat,\nteli fogaskerekekkel.\nvegyél eszközöket,\nvagy évekig elszöszölsz vele!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "Még egy utolsó túlélő kell nekünk!\nMajdnem készen vagyunk már!\nRövid látogatás mindenkihez,\nés az évet zárjuk győzelemmel."
 
