@@ -169,3 +169,13 @@ msgstr "Королева всіх скликає!\nХай дванадцятко
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "Страхітливі смаколики —\nНагодуй її враз!\nВід страшного обіду\nПідросте в кілька раз!"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "Має стрілки й коліщатка,\nТа чомусь не цокотить!\nІнструменти — й до роботи,\nПам'ятай, що час летить!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "Останній вцілілий —\nМи майже скінчили!\nУсіх понавідай —\nЩоб свято зустріли!"
