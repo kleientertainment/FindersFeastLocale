@@ -177,4 +177,4 @@ msgstr "En skive med hænder,\nOg proppet med mekanik.\nHusk dit værktøj;\nGå
 #. wilson-hint
 msgctxt "wilson-hint"
 msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
-msgstr "En sidste overlende!\nEnden er næsten fundet!\nEt hurtigt besøg til dem alle,\nOg så har du vundet!"
+msgstr "En sidste overlevende!\nEnden er næsten fundet!\nEt hurtigt besøg til dem alle,\nOg så har du vundet!"
