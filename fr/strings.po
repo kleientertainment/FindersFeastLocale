@@ -173,7 +173,7 @@ msgstr "Quelques friandises effrayantes!\nNourrissez-la pleinement!\nC'est comme
 #. wanda-hint
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
-msgstr "Un visage aiguillé,\net rempli d'engrenages.\nAyez les outils nécessaire,\nou ça va vous prendre des années!"
+msgstr "Un visage aiguillé,\net rempli d'engrenages.\nAyez les outils nécessaires,\nou ça va vous prendre des années!"
 
 #. wilson-hint
 msgctxt "wilson-hint"
