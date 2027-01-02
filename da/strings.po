@@ -162,7 +162,7 @@ msgstr "Vi føler so lidt flade,\nVi kunne bruge en opper!\nOverfyld os ikke -\n
 #. webber-hint
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
-msgstr "På dronningens befaling,\nVi arbejder organiseret!nSkaf tolv af hendes børn,\nOg fortæl at du har gjort som dikteret"
+msgstr "På dronningens befaling,\nVi arbejder organiseret!\nSkaf tolv af hendes børn,\nOg fortæl at du har gjort som dikteret"
 
 #. walter-hint
 msgctxt "walter-hint"
@@ -173,3 +173,8 @@ msgstr "Nogle skræmmende godbidder!\nGiv hende en masse!\nSådan bliver hun sto
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "En skive med hænder,\nOg proppet med mekanik.\nHusk dit værktøj;\nGå ik' i panik!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "En sidste overlende!\nEnden er næsten fundet!\nEt hurtigt besøg til dem alle,\nOg så har du vundet!"
